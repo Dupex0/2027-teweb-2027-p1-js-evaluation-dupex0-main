@@ -29,7 +29,7 @@ fetch(`data/${folderName}/products.json`).then(res => res.json()).then(data => {
                     <div class="product-info">
                         <h3>${product.title}</h3>
                         <p class="product-description">${product.description}</p>
-                        <p class="product-rating">⭐ ${product.rating}</p>
+                        <p class="product-rating">⭐${product.rating}</p>
                         <p class="product-stock">Stock : ${product.stock}</p>
                         <p class="product-brand">Marque : ${product.brand}</p>
                         <h3>${product.price} €</h3>
